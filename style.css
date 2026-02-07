@@ -1,0 +1,401 @@
+/* ============================= */
+/* RESET & BASE STYLES           */
+/* ============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.7;
+    background-color: #2E8B57;
+    color: #333;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ============================= */
+/* HEADER & NAVIGATION           */
+/* ============================= */
+header {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+header h1 {
+    color: #2E8B57;
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+nav a {
+    color: #0645AD;
+    text-decoration: none;
+    padding: 10px 18px;
+    background: #f8f9fa;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #e9ecef;
+}
+
+/* ============================= */
+/* MAIN CONTENT & SECTIONS       */
+/* ============================= */
+main {
+    background: transparent;
+}
+
+section {
+    background: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #2E8B57;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+section h3 {
+    color: #444;
+    margin: 25px 0 15px 0;
+    font-size: 1.3rem;
+}
+
+/* ============================= */
+/* RECIPE STYLES                 */
+/* ============================= */
+.recipe {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #2E8B57;
+}
+
+.recipe-toggle {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.toggle-btn {
+    padding: 10px 15px;
+    background: #e9ecef;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.toggle-btn.active {
+    background: #2E8B57;
+    color: white;
+    border-color: #26734d;
+}
+
+.toggle-btn:hover:not(.active) {
+    background: #dee2e6;
+}
+
+.recipe-version {
+    padding: 15px;
+    background: white;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.nutrition-note {
+    padding: 10px;
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+/* ============================= */
+/* TABLES                        */
+/* ============================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f8f9fa;
+}
+
+/* ============================= */
+/* LISTS                         */
+/* ============================= */
+ul, ol {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.checklist {
+    list-style: none;
+    margin-left: 0;
+}
+
+.checklist li {
+    margin-bottom: 10px;
+    padding: 8px;
+    background: white;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+/* ============================= */
+/* CALCULATOR STYLES             */
+/* ============================= */
+.calculator {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.calculate-button,
+.pdf-button,
+#submit-question {
+    background: #2E8B57;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 10px 5px;
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+.calculate-button:hover,
+.pdf-button:hover,
+#submit-question:hover {
+    background: #26734d;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 5px;
+    border-left: 4px solid #2E8B57;
+    display: none;
+}
+
+.recommendations {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #ddd;
+}
+
+/* ============================= */
+/* FORMS & TEXTAREAS             */
+/* ============================= */
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin: 15px 0;
+    font-family: inherit;
+    resize: vertical;
+}
+
+/* ============================= */
+/* BLOCKQUOTES                   */
+/* ============================= */
+blockquote {
+    background: #f8f9fa;
+    border-left: 4px solid #2E8B57;
+    padding: 15px;
+    margin: 20px 0;
+    font-style: italic;
+}
+
+/* ============================= */
+/* FOOTER                        */
+/* ============================= */
+footer {
+    text-align: center;
+    color: white;
+    padding: 30px;
+    margin-top: 40px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+.small {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.8);
+}
+
+/* ============================= */
+/* MOBILE RESPONSIVE             */
+/* ============================= */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    header {
+        padding: 20px 15px;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    nav a {
+        text-align: center;
+        padding: 14px;
+        margin: 0;
+        width: 100%;
+        font-size: 0.95rem;
+    }
+    
+    section {
+        padding: 25px 20px;
+    }
+    
+    section h2 {
+        font-size: 1.5rem;
+    }
+    
+    section h3 {
+        font-size: 1.2rem;
+    }
+    
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    .calculator {
+        padding: 15px;
+    }
+    
+    .input-group input,
+    .input-group select {
+        font-size: 16px;
+    }
+    
+    .recipe-toggle {
+        flex-direction: column;
+    }
+    
+    .toggle-btn {
+        width: 100%;
+    }
+    
+    .checklist li {
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+    }
+    
+    .calculate-button,
+    .pdf-button,
+    #submit-question {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+/* For very small screens */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+    
+    .subtitle {
+        font-size: 0.9rem;
+    }
+    
+    section h2 {
+        font-size: 1.4rem;
+    }
+    
+    section h3 {
+        font-size: 1.1rem;
+    }
+    
+    .recipe {
+        padding: 15px;
+    }
+}
